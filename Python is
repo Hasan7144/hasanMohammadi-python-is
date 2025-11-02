@@ -1,0 +1,20 @@
+is:
+a=5
+b=5
+C=10
+d=10
+e=0
+f=0
+g=-3
+h=-3
+i=
+j=8
+print(a is b)
+print(c is d)
+print(g is h)
+print(i is j)
+print(a is c)
+print(e is g)
+print(i is a)
+print(b is d)
+print(f is h)
